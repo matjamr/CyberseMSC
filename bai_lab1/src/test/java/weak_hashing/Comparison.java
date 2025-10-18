@@ -7,8 +7,8 @@ import static org.junit.jupiter.api.Assertions.*;
 
 public class Comparison {
 
-    private final SecurePasswordHasher secure = new SecurePasswordHasher();
-    private final Vulnerable vulnerable = new Vulnerable();
+    private final Fixed_Weak_Hashing_Jamroz secure = new Fixed_Weak_Hashing_Jamroz();
+    private final Vulnerable_Weak_Hashing_Jamroz vulnerable = new Vulnerable_Weak_Hashing_Jamroz();
 
     private final EnvironmentContext dummy = key -> null;
 

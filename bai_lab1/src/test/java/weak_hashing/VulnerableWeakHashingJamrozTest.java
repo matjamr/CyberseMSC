@@ -6,9 +6,9 @@ import org.junit.jupiter.api.function.Executable;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-public class SecurePasswordHasherTest {
+public class VulnerableWeakHashingJamrozTest {
 
-    private final SecurePasswordHasher hasher = new SecurePasswordHasher();
+    private final Fixed_Weak_Hashing_Jamroz hasher = new Fixed_Weak_Hashing_Jamroz();
     private final EnvironmentContext dummyContext = key -> null;
 
     @Test

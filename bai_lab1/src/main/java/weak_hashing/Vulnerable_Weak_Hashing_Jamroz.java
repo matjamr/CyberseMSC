@@ -5,7 +5,7 @@ import common.VulnerabilityLogic;
 
 import java.security.MessageDigest;
 
-public class Vulnerable implements VulnerabilityLogic {
+public class Vulnerable_Weak_Hashing_Jamroz implements VulnerabilityLogic {
     @Override
     public String process(String userInput, EnvironmentContext context) throws Exception {
         MessageDigest md = MessageDigest.getInstance("MD5");

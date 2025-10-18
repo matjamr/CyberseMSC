@@ -7,7 +7,7 @@ import de.mkammerer.argon2.Argon2Factory;
 
 import java.util.Arrays;
 
-public class SecurePasswordHasher implements VulnerabilityLogic {
+public class Fixed_Weak_Hashing_Jamroz implements VulnerabilityLogic {
     private static final int DEFAULT_MEMORY_KB = 47104;
     private static final int DEFAULT_ITERATIONS = 1;
     private static final int DEFAULT_PARALLELISM = 1;

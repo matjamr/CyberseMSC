@@ -7,8 +7,8 @@ import static org.junit.jupiter.api.Assertions.*;
 
 public class Comparison {
 
-    private final SecureCookieFlags secure = new SecureCookieFlags();
-    private final Vulnerable vulnerable = new Vulnerable();
+    private final Fixed_Secure_Cookie_Jamroz secure = new Fixed_Secure_Cookie_Jamroz();
+    private final Vulnerable_Secure_Cookie_Jamroz vulnerable = new Vulnerable_Secure_Cookie_Jamroz();
     private final EnvironmentContext dummy = key -> null;
 
     @Test

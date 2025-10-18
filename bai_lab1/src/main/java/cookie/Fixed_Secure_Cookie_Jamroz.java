@@ -5,7 +5,7 @@ import common.VulnerabilityLogic;
 
 import java.util.UUID;
 
-public class SecureCookieFlags implements VulnerabilityLogic {
+public class Fixed_Secure_Cookie_Jamroz implements VulnerabilityLogic {
 
     private static final String COOKIE_HEADER_TEMPLATE = "Set-Cookie: sessionId=%s";
 

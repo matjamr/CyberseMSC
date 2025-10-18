@@ -15,7 +15,7 @@ class VulnerableTest {
     @Test
     void when_processing_with_plain_session_id_then_returns_basic_set_cookie_without_security_flags() throws Exception {
         // Given
-        Vulnerable logic = new Vulnerable();
+        Vulnerable_Secure_Cookie_Jamroz logic = new Vulnerable_Secure_Cookie_Jamroz();
         String sessionId = "ABC123";
         DummyContext context = new DummyContext();
 
@@ -32,7 +32,7 @@ class VulnerableTest {
     @Test
     void when_processing_then_header_starts_with_set_cookie_and_session_id() throws Exception {
         // Given
-        Vulnerable logic = new Vulnerable();
+        Vulnerable_Secure_Cookie_Jamroz logic = new Vulnerable_Secure_Cookie_Jamroz();
         String sessionId = "ID-001";
         DummyContext context = new DummyContext();
 
@@ -47,7 +47,7 @@ class VulnerableTest {
     @Test
     void when_session_id_contains_special_chars_then_value_is_reflected_verbatim() throws Exception {
         // Given
-        Vulnerable logic = new Vulnerable();
+        Vulnerable_Secure_Cookie_Jamroz logic = new Vulnerable_Secure_Cookie_Jamroz();
         String sessionId = "raw;value=1\r\nX: y";
         DummyContext context = new DummyContext();
 
@@ -61,7 +61,7 @@ class VulnerableTest {
     @Test
     void when_multiple_calls_with_different_inputs_then_output_varies_accordingly() throws Exception {
         // Given
-        Vulnerable logic = new Vulnerable();
+        Vulnerable_Secure_Cookie_Jamroz logic = new Vulnerable_Secure_Cookie_Jamroz();
         DummyContext context = new DummyContext();
         String id1 = "ONE";
         String id2 = "TWO";

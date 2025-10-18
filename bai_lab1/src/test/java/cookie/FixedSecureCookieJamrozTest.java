@@ -4,7 +4,7 @@ import common.EnvironmentContext;
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
 
-class SecureCookieFlagsTest {
+class FixedSecureCookieJamrozTest {
 
     private static class DummyContext implements EnvironmentContext {
         @Override
@@ -14,7 +14,7 @@ class SecureCookieFlagsTest {
     @Test
     void when_building_cookie_header_with_session_id_then_returns_all_security_flags_in_stable_order() {
         // Given
-        SecureCookieFlags logic = new SecureCookieFlags();
+        Fixed_Secure_Cookie_Jamroz logic = new Fixed_Secure_Cookie_Jamroz();
         String sessionId = "TEST_ID";
 
         // When
@@ -30,7 +30,7 @@ class SecureCookieFlagsTest {
     @Test
     void when_processing_request_then_includes_session_id_and_all_security_flags() throws Exception {
         // Given
-        SecureCookieFlags logic = new SecureCookieFlags();
+        Fixed_Secure_Cookie_Jamroz logic = new Fixed_Secure_Cookie_Jamroz();
         DummyContext context = new DummyContext();
 
         // When
@@ -49,7 +49,7 @@ class SecureCookieFlagsTest {
     @Test
     void when_parsing_max_age_then_value_equals_1800() {
         // Given
-        SecureCookieFlags logic = new SecureCookieFlags();
+        Fixed_Secure_Cookie_Jamroz logic = new Fixed_Secure_Cookie_Jamroz();
         String sessionId = "X";
 
         // When
@@ -73,7 +73,7 @@ class SecureCookieFlagsTest {
     @Test
     void when_building_cookie_header_then_secure_and_http_only_present_exactly_once() {
         // Given
-        SecureCookieFlags logic = new SecureCookieFlags();
+        Fixed_Secure_Cookie_Jamroz logic = new Fixed_Secure_Cookie_Jamroz();
         String sessionId = "Y";
 
         // When
@@ -89,7 +89,7 @@ class SecureCookieFlagsTest {
     @Test
     void when_using_vulnerable_implementation_then_security_flags_are_missing() throws Exception {
         // Given
-        cookie.Vulnerable vuln = new cookie.Vulnerable();
+        Vulnerable_Secure_Cookie_Jamroz vuln = new Vulnerable_Secure_Cookie_Jamroz();
         DummyContext context = new DummyContext();
         String sessionId = "VID";
 
